@@ -1,5 +1,5 @@
 1. No menu do Eclipse, selecione *Help → Install New Software...*
-![Install01](docs/images/install01.png)
+![Install01](https://github.com/saeg/baduino/blob/master/docs/images/install01.png?raw=true)
 
 2. Na janela *Install*, no campo *Work with*, digite `https://saeg.github.io/update-site`
 ![Install02](docs/images/install02.png)
