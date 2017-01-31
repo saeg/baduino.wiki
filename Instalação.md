@@ -1,5 +1,3 @@
-## Instalação
-
 1. No menu do Eclipse, selecione *Help → Install New Software...*
 ![Install01](docs/images/install01.png)
 
