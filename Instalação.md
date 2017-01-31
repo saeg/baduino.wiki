@@ -2,13 +2,13 @@
 ![Install01](https://github.com/saeg/baduino/blob/master/docs/images/install01.png?raw=true)
 
 2. Na janela *Install*, no campo *Work with*, digite `https://saeg.github.io/update-site`
-![Install02](docs/images/install02.png)
+![Install02](https://github.com/saeg/baduino/blob/master/docs/images/install02.png?raw=true)
 
 3. Selecione a última versão da Baduino e clique em *Next*
-![Install03](docs/images/install03.png)
+![Install03](https://github.com/saeg/baduino/blob/master/docs/images/install03.png?raw=true)
 
 4. Siga os passos do instalador.                        
-![Install04](docs/images/install04.png)
+![Install04](https://github.com/saeg/baduino/blob/master/docs/images/install01.png?raw=true)
 
 ## Requisitos
 * Java 1.8
